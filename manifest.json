@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28.1724",
+  "version": "2026.12.28.1740",
   "notes": "VeloPatch Live Data (Bundesliga + Roshn Saudi League + BRI Super League)",
   "dt870Hash": "47c0fd2aee03fe91171e8c16bcb464d9abc55a509d2d6d46afe652e9a9a2b086",
   "dt870FileSize": 12662080,
@@ -7,67 +7,67 @@
     {
       "name": "c7e4a912.dat",
       "size": 12662080,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/c7e4a912.dat"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat"
     },
     {
       "name": "pc9272_mobile_and.pak",
       "size": 365,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9272_mobile_and.pak"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9272_mobile_and.pak"
     },
     {
       "name": "pc9272_mobile_and.ucas",
       "size": 448,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9272_mobile_and.ucas"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9272_mobile_and.ucas"
     },
     {
       "name": "pc9272_mobile_and.utoc",
       "size": 422,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9272_mobile_and.utoc"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9272_mobile_and.utoc"
     },
     {
       "name": "pc9273_mobile_and.pak",
       "size": 365,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9273_mobile_and.pak"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9273_mobile_and.pak"
     },
     {
       "name": "pc9273_mobile_and.ucas",
       "size": 1852672,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9273_mobile_and.ucas"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9273_mobile_and.ucas"
     },
     {
       "name": "pc9273_mobile_and.utoc",
       "size": 18806,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9273_mobile_and.utoc"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9273_mobile_and.utoc"
     },
     {
       "name": "pc9274_mobile_and.pak",
       "size": 365,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9274_mobile_and.pak"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9274_mobile_and.pak"
     },
     {
       "name": "pc9274_mobile_and.ucas",
       "size": 353776,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9274_mobile_and.ucas"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9274_mobile_and.ucas"
     },
     {
       "name": "pc9274_mobile_and.utoc",
       "size": 4637,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9274_mobile_and.utoc"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9274_mobile_and.utoc"
     },
     {
       "name": "pc9275_mobile_and.pak",
       "size": 365,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9275_mobile_and.pak"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.pak"
     },
     {
       "name": "pc9275_mobile_and.ucas",
       "size": 4105904,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9275_mobile_and.ucas"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.ucas"
     },
     {
       "name": "pc9275_mobile_and.utoc",
       "size": 30486,
-      "url": "https://raw.githubusercontent.com/Zieyadilhami/velopatch-data/main/pc9275_mobile_and.utoc"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.utoc"
     }
   ]
 }
