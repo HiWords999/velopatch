@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.29.1236",
+  "version": "2026.12.29.1337",
   "notes": "VeloPatch Live Data (BRI Super League)",
-  "dt870Hash": "8707aebaa1b697217a49627c301b281f89ba0bbb7c8aecae0cc3c7cb2be52bf3",
-  "dt870FileSize": 7826712,
+  "dt870Hash": "24177520df958f28d69259f3b1baa75005569de40b7d9defdf103cecaf48b91e",
+  "dt870FileSize": 6728494,
   "files": [
     {
       "name": "c7e4a912.dat",
-      "size": 7826712,
+      "size": 6728494,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat"
     },
     {
