@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "notes": "Pembaruan VeloPatch: BRI Super League, dukungan 90/120 FPS, dan opsi Grafik Ultra.",
+  "version": "2026.12.29.2358",
+  "notes": "VeloPatch Live Data (BRI Super League)",
   "dt870Hash": "a7bcdbd0fef3e8f89291c456aac384a0aeea996eecb0b830ecbfbb8cec923650",
   "dt870FileSize": 6728494,
   "files": [
@@ -16,12 +16,12 @@
     },
     {
       "name": "Amir_9999_P.ucas",
-      "size": 169811808,
+      "size": 172575536,
       "url": "https://github.com/HiWords999/velopatch/releases/download/assets/Amir_9999_P.ucas"
     },
     {
       "name": "Amir_9999_P.utoc",
-      "size": 790531,
+      "size": 810185,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/Amir_9999_P.utoc"
     },
     {
@@ -83,11 +83,6 @@
       "name": "pc9275_mobile_and.utoc",
       "size": 30486,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.utoc"
-    },
-    {
-      "name": "cpk_base.zip",
-      "size": 660909802,
-      "url": "https://github.com/HiWords999/velopatch/releases/download/assets/cpk_base.zip"
     }
   ]
 }
