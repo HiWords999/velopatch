@@ -83,6 +83,11 @@
       "name": "pc9275_mobile_and.utoc",
       "size": 30486,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.utoc"
+    },
+    {
+      "name": "cpk_base.zip",
+      "size": 658050039,
+      "url": "https://github.com/HiWords999/velopatch/releases/download/assets/cpk_base.zip"
     }
   ]
 }
