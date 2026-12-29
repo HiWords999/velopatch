@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29.1342",
+  "version": "2026.12.29.1352",
   "notes": "VeloPatch Live Data (BRI Super League)",
   "dt870Hash": "a7bcdbd0fef3e8f89291c456aac384a0aeea996eecb0b830ecbfbb8cec923650",
   "dt870FileSize": 6728494,
@@ -8,6 +8,21 @@
       "name": "c7e4a912.dat",
       "size": 6728494,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat"
+    },
+    {
+      "name": "Amir_9999_P.pak",
+      "size": 347,
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/Amir_9999_P.pak"
+    },
+    {
+      "name": "Amir_9999_P.ucas",
+      "size": 166224672,
+      "url": "https://github.com/HiWords999/velopatch/releases/download/assets/Amir_9999_P.ucas"
+    },
+    {
+      "name": "Amir_9999_P.utoc",
+      "size": 805687,
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/Amir_9999_P.utoc"
     },
     {
       "name": "pc9272_mobile_and.pak",
