@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.30.0911",
+  "version": "2026.12.30.0917",
   "notes": "Pembaruan VeloPatch: Logo resmi, kit 3D, dan mini-kit Persib Bandung lengkap.",
   "dt870Hash": "c29689d56432c622089257d372e353b9011a36ba04493235be2659c1bd15ceae",
   "dt870FileSize": 6819120,
@@ -92,17 +92,20 @@
     {
       "name": "pc9899_mobile_and.pak",
       "size": 347,
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.pak"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.pak",
+      "sha256": "2d0ea228e8f23730a7a6ff6a2d95a4f99bef19cdb32fdc3184a4fad0a975743a"
     },
     {
       "name": "pc9899_mobile_and.ucas",
       "size": 3100271,
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.ucas"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.ucas",
+      "sha256": "07b9ff8bc79fcb78b1752008d04cc7e66ed004276ff00e6b063e9e874ef51d12"
     },
     {
       "name": "pc9899_mobile_and.utoc",
       "size": 3782,
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.utoc"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.utoc",
+      "sha256": "131a77ff5cc3fac5f1e4763c991ed98a38156a730b9e290a8217686bcc16e217"
     }
   ]
 }
