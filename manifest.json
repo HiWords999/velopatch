@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.30.0910",
-  "notes": "Pembaruan VeloPatch: Perbaikan logo resmi Persib Bandung di My League.",
+  "version": "2026.12.30.0911",
+  "notes": "Pembaruan VeloPatch: Logo resmi, kit 3D, dan mini-kit Persib Bandung lengkap.",
   "dt870Hash": "c29689d56432c622089257d372e353b9011a36ba04493235be2659c1bd15ceae",
   "dt870FileSize": 6819120,
   "files": [
@@ -96,12 +96,12 @@
     },
     {
       "name": "pc9899_mobile_and.ucas",
-      "size": 695132,
+      "size": 3100271,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.ucas"
     },
     {
       "name": "pc9899_mobile_and.utoc",
-      "size": 1174,
+      "size": 3782,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.utoc"
     }
   ]
