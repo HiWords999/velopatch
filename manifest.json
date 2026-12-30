@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.29.2358.1",
-  "notes": "Pembaruan VeloPatch: Perbaikan Scoreboard UCL.",
-  "dt870Hash": "a7bcdbd0fef3e8f89291c456aac384a0aeea996eecb0b830ecbfbb8cec923650",
-  "dt870FileSize": 6728494,
+  "version": "2026.12.30.0721",
+  "notes": "Pembaruan VeloPatch: Perbaikan Persib Bandung di My League dan Scoreboard UCL.",
+  "dt870Hash": "da61260087717998d6bbf71cdcae3e4a6541634c6ca33215f0ca0ebdff699889",
+  "dt870FileSize": 6817072,
   "files": [
     {
       "name": "c7e4a912.dat",
-      "size": 6728494,
+      "size": 6817072,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat"
     },
     {
