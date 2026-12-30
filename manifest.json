@@ -1,14 +1,14 @@
 {
-  "version": "2026.12.30.0919",
-  "notes": "Pembaruan VeloPatch: Perbaikan FC saat memilih Persib Bandung di My League.",
-  "dt870Hash": "ad283bdc42ef56ba9a0b29dfbd123fdbea3d71851edb2fe1eed6246351619595",
-  "dt870FileSize": 6819120,
+  "version": "2026.12.30.0946",
+  "notes": "Pembaruan VeloPatch: Perbaikan FC pelatih Persib Bandung (4945) di My League.",
+  "dt870Hash": "6b9e14c40fdf868ab2930ccbea86a3d71d7852e83410135f02c8546eb236d30a",
+  "dt870FileSize": 6823216,
   "files": [
     {
       "name": "c7e4a912.dat",
-      "size": 6819120,
+      "size": 6823216,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat",
-      "sha256": "2fe0d072bfff203d1cde4b2b67c33ac429ddc922bf5975496527dfdef989e1e7"
+      "sha256": "36cb629ba2fbbdf67b6aa242efb53c6059c0b432c7fdc82b54f41ec00e01a0d9"
     },
     {
       "name": "Amir_9999_P.pak",
