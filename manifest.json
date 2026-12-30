@@ -1,14 +1,14 @@
 {
-  "version": "2026.12.30.0946",
-  "notes": "Pembaruan VeloPatch: Perbaikan FC pelatih Persib Bandung (4945) di My League.",
-  "dt870Hash": "6b9e14c40fdf868ab2930ccbea86a3d71d7852e83410135f02c8546eb236d30a",
-  "dt870FileSize": 6823216,
+  "version": "2026.12.30.1000",
+  "notes": "Pembaruan VeloPatch: Perbaikan Kit 3D & UniColor Persib Bandung (4945).",
+  "dt870Hash": "7866fe0a4fd9b2a7bd49aa6fab78ba02ac6a1329ce51dd64cb5f081c649a1d22",
+  "dt870FileSize": 6829424,
   "files": [
     {
       "name": "c7e4a912.dat",
-      "size": 6823216,
+      "size": 6829424,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat",
-      "sha256": "36cb629ba2fbbdf67b6aa242efb53c6059c0b432c7fdc82b54f41ec00e01a0d9"
+      "sha256": "440c032b234e8c073022c666937db21878efa1bac0b3d42760eb91909b81e74a"
     },
     {
       "name": "Amir_9999_P.pak",
