@@ -1,13 +1,14 @@
 {
-  "version": "2026.12.30.0917",
-  "notes": "Pembaruan VeloPatch: Logo resmi, kit 3D, dan mini-kit Persib Bandung lengkap.",
-  "dt870Hash": "c29689d56432c622089257d372e353b9011a36ba04493235be2659c1bd15ceae",
+  "version": "2026.12.30.0919",
+  "notes": "Pembaruan VeloPatch: Perbaikan FC saat memilih Persib Bandung di My League.",
+  "dt870Hash": "ad283bdc42ef56ba9a0b29dfbd123fdbea3d71851edb2fe1eed6246351619595",
   "dt870FileSize": 6819120,
   "files": [
     {
       "name": "c7e4a912.dat",
       "size": 6819120,
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat"
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat",
+      "sha256": "2fe0d072bfff203d1cde4b2b67c33ac429ddc922bf5975496527dfdef989e1e7"
     },
     {
       "name": "Amir_9999_P.pak",
