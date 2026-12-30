@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.30.1000",
-  "notes": "Pembaruan VeloPatch: Perbaikan Kit 3D & UniColor Persib Bandung (4945).",
+  "version": "2026.12.30.1027",
+  "notes": "Pembaruan VeloPatch: Tambahan 28 miniface pemain Persib Bandung.",
   "dt870Hash": "7866fe0a4fd9b2a7bd49aa6fab78ba02ac6a1329ce51dd64cb5f081c649a1d22",
   "dt870FileSize": 6829424,
   "files": [
@@ -98,15 +98,15 @@
     },
     {
       "name": "pc9899_mobile_and.ucas",
-      "size": 3100271,
+      "size": 12340831,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.ucas",
-      "sha256": "07b9ff8bc79fcb78b1752008d04cc7e66ed004276ff00e6b063e9e874ef51d12"
+      "sha256": "1ee47a9f9e03cf4739eccd63261690ff3437b06f04b403b0e862605b24543e0f"
     },
     {
       "name": "pc9899_mobile_and.utoc",
-      "size": 3782,
+      "size": 11027,
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.utoc",
-      "sha256": "131a77ff5cc3fac5f1e4763c991ed98a38156a730b9e290a8217686bcc16e217"
+      "sha256": "3b1861f733a3de0dc36de28b1a89fc16883861c6904427328cc67670d2d212a5"
     }
   ]
 }
