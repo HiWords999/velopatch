@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.31.2337",
+  "version": "2026.12.31.2351",
   "notes": "Pembaruan Live Data & Pack Baru:\n• Penambahan 5 Pack Baru: World Classic All-Stars, Kick Artists, Piemonte BN, Young Stars 2027, dan New Year's Gift 2027.\n• Pembaruan Live Data terbaru lengkap dengan BRI Super League.\n• Perbaikan Booster, statistik/OVR Lv.1, Special Skills, serta afiliasi klub dan Timnas.",
   "dt870Hash": "8c87be59078b769a5e74e9d819926da038762d8481ce21727961dba0fcfd8be4",
   "dt870FileSize": 8338832,
@@ -12,8 +12,8 @@
     },
     {
       "name": "pack_update.zip",
-      "size": 1057527,
-      "sha256": "6bcd5af0f170e9bc8103f49e1af0f86873857a654c61027ff535da3a0c0ce1f6",
+      "size": 1059781,
+      "sha256": "a922c035386a2564bd8927f3ad3da2ba8631ceda0355a77c50da2c0b9098cc1b",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pack_update.zip"
     },
     {
