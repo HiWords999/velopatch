@@ -1,14 +1,20 @@
 {
-  "version": "2026.12.31.1200",
-  "notes": "PEMBARUAN FITUR BARU:\n• Custom Soundtrack — Tambah lagu sendiri (MP3/WAV), support Batch Import & hemat RAM.\n• Resume Download + Auto-Retry — Unduhan terputus otomatis lanjut tanpa mengulang dari awal.\n• Third Kit Baru — Penambahan Kit Ketiga untuk seluruh tim Premier League, LaLiga, & Serie A.\n• UI Menu Utama Baru — Tampilan lebih segar, rapi, dan responsif.\n• Sprint Master League Full 1 Musim — Kini bisa dimainkan penuh hingga tamat 1 musim.\n• Standard Player (Kontrak) — Daftar & pembelian semua pemain standar (termasuk BRI Super League) aktif penuh.\n• Dukungan Android 7.0 – 16 — Lebih stabil dan mengurangi Force Close di perangkat lama.\n\nPERBAIKAN BUG:\n• Fix Sprint Master League yang sebelumnya stuck di Match 1.\n• Fix Gaya Main (Playstyle) pemain yang sebelumnya terbaca Basic.\n• Fix Jersey Away My League yang tertukar dengan klub lawan.\n• Fix Logo Klub kartu Epic/Legend yang sebelumnya salah.\n• Fix Scoreboard UCL, Appearance Persib, serta stabilitas Launcher & saat masuk game.",
-  "dt870Hash": "53c1ead00a48c6bdac45df940b6f129d3d82e9eef35dcd5e2128009f842f8550",
-  "dt870FileSize": 11308368,
+  "version": "2026.12.31.2245",
+  "notes": "PEMBARUAN LIVE DATA & PACK BARU (31 Des 2026):\n• Live Data Terbaru + BRI Super League (18 klub, 563 pemain, Persib 4945, taktik & formasi lengkap).\n• 5 Pack Baru Langsung di Launcher (63 pemain baru):\n  1. WORLD CLASSIC ALL-STARS — Pelé, Platini, Beckenbauer, Rummenigge, Zico, Gerd Müller, Puskás + 20 Highlights.\n  2. KICK ARTISTS — Show Time Vitinha, Nico Paz, Valverde + 8 Highlights.\n  3. PIEMONTE BN — Epic Buffon, Zambrotta, Thuram + 8 Highlights.\n  4. YOUNG STARS 2027 — Show Time Arda Güler, Luka Vušković, Rio Ngumoha + 8 Highlights.\n  5. NEW YEAR'S GIFT 2027 — Show Time McTominay, Ferran Torres, Alexander-Arnold.\n• Update Katalog Pemain Standar (19.092 pemain domestik termasuk BRI Super League).\n• Fix seluruh afiliasi klub & logo Timnas (533+ pemain terkoreksi otomatis).",
+  "dt870Hash": "c2bf6f091eff85daca7924c73aa621c35174e6e21787e8ab2f9d8bc674cb9cf1",
+  "dt870FileSize": 8342912,
   "files": [
     {
       "name": "c7e4a912.dat",
-      "size": 11308368,
-      "sha256": "d84303aa3c8c8ff567857b438b08115a0cf87c1c8eb110d2ffbaffc800e89030",
+      "size": 8342912,
+      "sha256": "6e3c8f1690c1ec8f6780ab82887b0687bb1fc33f8cc34c3e036dae6a25d6ed0b",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat"
+    },
+    {
+      "name": "pack_update.zip",
+      "size": 1056842,
+      "sha256": "7916654701bef276616c165091e8b7cbef383062f75201df03a0fc134a46262a",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pack_update.zip"
     },
     {
       "name": "Amir_9999_P.pak",
