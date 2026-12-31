@@ -1,112 +1,108 @@
 {
-  "version": "2026.12.30.1027",
-  "notes": "Pembaruan VeloPatch: Tambahan 28 miniface pemain Persib Bandung.",
-  "dt870Hash": "7866fe0a4fd9b2a7bd49aa6fab78ba02ac6a1329ce51dd64cb5f081c649a1d22",
-  "dt870FileSize": 6829424,
+  "version": "2026.12.31.1200",
+  "notes": "PEMBARUAN FITUR BARU:\n• Custom Soundtrack — Tambah lagu sendiri (MP3/WAV), support Batch Import & hemat RAM.\n• Resume Download + Auto-Retry — Unduhan terputus otomatis lanjut tanpa mengulang dari awal.\n• Third Kit Baru — Penambahan Kit Ketiga untuk seluruh tim Premier League, LaLiga, & Serie A.\n• UI Menu Utama Baru — Tampilan lebih segar, rapi, dan responsif.\n• Sprint Master League Full 1 Musim — Kini bisa dimainkan penuh hingga tamat 1 musim.\n• Standard Player (Kontrak) — Daftar & pembelian semua pemain standar (termasuk BRI Super League) aktif penuh.\n• Dukungan Android 7.0 – 16 — Lebih stabil dan mengurangi Force Close di perangkat lama.\n\nPERBAIKAN BUG:\n• Fix Sprint Master League yang sebelumnya stuck di Match 1.\n• Fix Gaya Main (Playstyle) pemain yang sebelumnya terbaca Basic.\n• Fix Jersey Away My League yang tertukar dengan klub lawan.\n• Fix Logo Klub kartu Epic/Legend yang sebelumnya salah.\n• Fix Scoreboard UCL, Appearance Persib, serta stabilitas Launcher & saat masuk game.",
+  "dt870Hash": "53c1ead00a48c6bdac45df940b6f129d3d82e9eef35dcd5e2128009f842f8550",
+  "dt870FileSize": 11308368,
   "files": [
     {
       "name": "c7e4a912.dat",
-      "size": 6829424,
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat",
-      "sha256": "440c032b234e8c073022c666937db21878efa1bac0b3d42760eb91909b81e74a"
+      "size": 11308368,
+      "sha256": "d84303aa3c8c8ff567857b438b08115a0cf87c1c8eb110d2ffbaffc800e89030",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat"
     },
     {
       "name": "Amir_9999_P.pak",
       "size": 347,
+      "sha256": "2d0ea228e8f23730a7a6ff6a2d95a4f99bef19cdb32fdc3184a4fad0a975743a",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/Amir_9999_P.pak"
     },
     {
       "name": "Amir_9999_P.ucas",
-      "size": 172575536,
+      "size": 178649616,
       "url": "https://github.com/HiWords999/velopatch/releases/download/assets/Amir_9999_P.ucas"
     },
     {
       "name": "Amir_9999_P.utoc",
-      "size": 810185,
+      "size": 828335,
+      "sha256": "833a74ed7f100191e2d22760232e0c6cd8a59788cce5e639e55841c5e42bb8d3",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/Amir_9999_P.utoc"
     },
     {
       "name": "pc9272_mobile_and.pak",
       "size": 365,
+      "sha256": "542abbd099434d86bb52477d5f6f988ba1d5930cdcfc65c87869746775964323",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9272_mobile_and.pak"
     },
     {
       "name": "pc9272_mobile_and.ucas",
       "size": 448,
+      "sha256": "1760c5e0bd28bdcc3afaeb6cf78710a078cc10fdafbb28b14d030362647a065a",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9272_mobile_and.ucas"
     },
     {
       "name": "pc9272_mobile_and.utoc",
       "size": 422,
+      "sha256": "97a2cb747e9390b1116055bb5a0c293d8b007aac1ca375285cca57e896f8603b",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9272_mobile_and.utoc"
     },
     {
       "name": "pc9273_mobile_and.pak",
       "size": 365,
+      "sha256": "185bf6f8217e767bda83f232f0ebfe1e26603204568f3ac75a5211a034c0fb17",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9273_mobile_and.pak"
     },
     {
       "name": "pc9273_mobile_and.ucas",
       "size": 1852672,
+      "sha256": "6a7cbe65403566393b64b2335490b6db85711fb8a6a10a99efb1538a94f1fe00",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9273_mobile_and.ucas"
     },
     {
       "name": "pc9273_mobile_and.utoc",
       "size": 18806,
+      "sha256": "c7c7c724d2e6ad7bcffba2968c3d79dd1ce6e80e9cf5d567f663e3da42a39e93",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9273_mobile_and.utoc"
     },
     {
       "name": "pc9274_mobile_and.pak",
       "size": 365,
+      "sha256": "8faf26687f52b6fa8d9d7380a5e71e5f4692cffc97eda71a08de19faf37cb0b1",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9274_mobile_and.pak"
     },
     {
       "name": "pc9274_mobile_and.ucas",
       "size": 353776,
+      "sha256": "956c6bd42c8d20443b8105f8e7012fdd4bf67d46921e3f27a72f7870cfdecc86",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9274_mobile_and.ucas"
     },
     {
       "name": "pc9274_mobile_and.utoc",
       "size": 4637,
+      "sha256": "9c04ab8e510b961ec6f366227e9641d6d405a459e6da2edb587020c928d71ced",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9274_mobile_and.utoc"
     },
     {
       "name": "pc9275_mobile_and.pak",
       "size": 365,
+      "sha256": "f5f2382c5d1195ff992a3afb083246e7f5493c298deeaca63b882be349347503",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.pak"
     },
     {
       "name": "pc9275_mobile_and.ucas",
       "size": 4105904,
+      "sha256": "c795805d0780c29a3f06649684b3beb0d1719be48baa6d96a60c64cdfc39cc83",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.ucas"
     },
     {
       "name": "pc9275_mobile_and.utoc",
       "size": 30486,
+      "sha256": "ff0a87b99acf47bfa970b0b3f11c39effffa616622df1ae6efb2519187dc3ec1",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.utoc"
     },
     {
       "name": "cpk_base.zip",
       "size": 660909802,
       "url": "https://github.com/HiWords999/velopatch/releases/download/assets/cpk_base.zip"
-    },
-    {
-      "name": "pc9899_mobile_and.pak",
-      "size": 347,
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.pak",
-      "sha256": "2d0ea228e8f23730a7a6ff6a2d95a4f99bef19cdb32fdc3184a4fad0a975743a"
-    },
-    {
-      "name": "pc9899_mobile_and.ucas",
-      "size": 12340831,
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.ucas",
-      "sha256": "1ee47a9f9e03cf4739eccd63261690ff3437b06f04b403b0e862605b24543e0f"
-    },
-    {
-      "name": "pc9899_mobile_and.utoc",
-      "size": 11027,
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9899_mobile_and.utoc",
-      "sha256": "3b1861f733a3de0dc36de28b1a89fc16883861c6904427328cc67670d2d212a5"
     }
   ]
 }
