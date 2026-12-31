@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.31.2351",
+  "version": "2027.01.01.0010",
   "notes": "Pembaruan Live Data & Pack Baru:\n• Penambahan 5 Pack Baru: World Classic All-Stars, Kick Artists, Piemonte BN, Young Stars 2027, dan New Year's Gift 2027.\n• Pembaruan Live Data terbaru lengkap dengan BRI Super League.\n• Perbaikan Booster, statistik/OVR Lv.1, Special Skills, serta afiliasi klub dan Timnas.",
   "dt870Hash": "8c87be59078b769a5e74e9d819926da038762d8481ce21727961dba0fcfd8be4",
   "dt870FileSize": 8338832,
@@ -12,9 +12,9 @@
     },
     {
       "name": "pack_update.zip",
-      "size": 1059781,
-      "sha256": "a922c035386a2564bd8927f3ad3da2ba8631ceda0355a77c50da2c0b9098cc1b",
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pack_update.zip"
+      "size": 1059596,
+      "sha256": "5f80e19c04da06a3bf5d430f12cd3abe8c96005be34f4acec2518990827114d3",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/c5dab809336a2486e8a511747dbc11674c55e361/pack_update.zip"
     },
     {
       "name": "Amir_9999_P.pak",
