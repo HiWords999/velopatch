@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.31.2245",
+  "version": "2026.12.31.2259",
   "notes": "PEMBARUAN LIVE DATA & PACK BARU (31 Des 2026):\n• Live Data Terbaru + BRI Super League (18 klub, 563 pemain, Persib 4945, taktik & formasi lengkap).\n• 5 Pack Baru Langsung di Launcher (63 pemain baru):\n  1. WORLD CLASSIC ALL-STARS — Pelé, Platini, Beckenbauer, Rummenigge, Zico, Gerd Müller, Puskás + 20 Highlights.\n  2. KICK ARTISTS — Show Time Vitinha, Nico Paz, Valverde + 8 Highlights.\n  3. PIEMONTE BN — Epic Buffon, Zambrotta, Thuram + 8 Highlights.\n  4. YOUNG STARS 2027 — Show Time Arda Güler, Luka Vušković, Rio Ngumoha + 8 Highlights.\n  5. NEW YEAR'S GIFT 2027 — Show Time McTominay, Ferran Torres, Alexander-Arnold.\n• Update Katalog Pemain Standar (19.092 pemain domestik termasuk BRI Super League).\n• Fix seluruh afiliasi klub & logo Timnas (533+ pemain terkoreksi otomatis).",
   "dt870Hash": "c2bf6f091eff85daca7924c73aa621c35174e6e21787e8ab2f9d8bc674cb9cf1",
   "dt870FileSize": 8342912,
@@ -104,6 +104,42 @@
       "size": 30486,
       "sha256": "ff0a87b99acf47bfa970b0b3f11c39effffa616622df1ae6efb2519187dc3ec1",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9275_mobile_and.utoc"
+    },
+    {
+      "name": "pc9276_mobile_and.pak",
+      "size": 365,
+      "sha256": "336b169750b4e56d4d197f0a2cf6751a73f0cd676e99d8ef04b02bf76a088369",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9276_mobile_and.pak"
+    },
+    {
+      "name": "pc9276_mobile_and.ucas",
+      "size": 5428496,
+      "sha256": "b3e033c58aef433ff8c8b52da3f8b32836a591da03043ba324c1206b904e00d6",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9276_mobile_and.ucas"
+    },
+    {
+      "name": "pc9276_mobile_and.utoc",
+      "size": 56491,
+      "sha256": "283785d149f9fb7e5fa21e9decbc84dd611c9606696436b2419984dacc4ecf59",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9276_mobile_and.utoc"
+    },
+    {
+      "name": "pc9277_mobile_and.pak",
+      "size": 365,
+      "sha256": "5e0e75cfe36c1a7352484fc29c782a4aa2122eb964b70a8d5f23f724f795ea9d",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9277_mobile_and.pak"
+    },
+    {
+      "name": "pc9277_mobile_and.ucas",
+      "size": 1135088,
+      "sha256": "7dbb908060b7ac02277f802dabec623b1ee3f90159d71c5b1ad8a99b88b9601e",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9277_mobile_and.ucas"
+    },
+    {
+      "name": "pc9277_mobile_and.utoc",
+      "size": 12426,
+      "sha256": "0f738d38d25960e139d61fcf611ccbec4190a65222b17572a89eb8f53ea4ccd6",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pc9277_mobile_and.utoc"
     },
     {
       "name": "cpk_base.zip",
