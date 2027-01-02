@@ -1,20 +1,18 @@
 {
-  "version": "2027.01.01.0036",
-  "notes": "Pembaruan Live Data & Pack Baru:\n• Penambahan 5 Pack Baru: World Classic All-Stars, Kick Artists, Piemonte BN, Young Stars 2027, dan New Year's Gift 2027.\n• Pembaruan banner resmi menu Contract terbaru (Special Player List, Packs, dan Customizable Elements).\n• Pembaruan Live Data BRI Super League, perbaikan Booster, OVR Lv.1, Special Skills, serta afiliasi klub dan Timnas.",
-  "dt870Hash": "8c87be59078b769a5e74e9d819926da038762d8481ce21727961dba0fcfd8be4",
-  "dt870FileSize": 8338832,
+  "version": "2027.01.02.1851",
+  "minApkBuild": 1,
+  "apkUpdateTitle": "Wajib Update APK Terbaru",
+  "apkUpdateNotes": "Tersedia APK VeloPatch terbaru. Silakan update lewat video YouTube berikut.",
+  "apkUpdateUrl": "",
+  "notes": "Pembaruan VeloPatch eFootball™ 2027 Mobile v11.2.1 Offline (2 Januari 2027)\n\nFitur & Konten Baru:\n• Unlock Frame Rate hingga 90, 120, 144, dan Unlimited FPS.\n• Penambahan Pengaturan Kecepatan Laga (Game Speed -2 s/d +2) di menu Play Settings.\n• Unlock Pengaturan Umum & Pengaturan Laga (Waktu Laga, AI Level, Stadion, Cuaca, dll.) pada My League dan Sprint Master League.\n• Full Booster Crafting hingga +8 & Remove Circle.\n• Penambahan Liga Fußball-Bundesliga (18 klub) di My League, 57 tim tambahan di Exhibition, Ballpack Season 26/27 (26 bola baru), 5 Pack terbaru, serta pembaruan banner Contract.\n\nPerbaikan Bug:\n• Perbaikan Skill Training, Booster +3 s/d +8, OVR Lv.1, dan logo klub/Timnas.\n• Perbaikan Force Close & layar hitam pada Android 10 / RAM 3–4 GB serta freeze di Launcher.\n• Perbaikan Sprint Master League, Playstyle, Jersey Away My League, dan Scoreboard UCL.",
+  "dt870Hash": "74db228c6a8b6030d826690e9bb420f5b13eee5682099d164b2ebf329b2665bb",
+  "dt870FileSize": 10526640,
   "files": [
     {
       "name": "c7e4a912.dat",
-      "size": 8338832,
-      "sha256": "60ed1a9172df71567005ebcbcc3bddffc0eff038001cb31d3182e0e538b8e066",
+      "size": 10526640,
+      "sha256": "ed39c33bf9222045a908a3be4c9cd8642ff5fc5fbcee1521bb1b2efecebbb715",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/c7e4a912.dat"
-    },
-    {
-      "name": "pack_update.zip",
-      "size": 1080407,
-      "sha256": "620686d567bac45f3493046609e161ad0dbd47267f9b9063978df831dd5d893f",
-      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/13b17e7abee70cd0291eddc56851e02b96fa29ae/pack_update.zip"
     },
     {
       "name": "Amir_9999_P.pak",
@@ -24,14 +22,20 @@
     },
     {
       "name": "Amir_9999_P.ucas",
-      "size": 178649616,
+      "size": 210417664,
       "url": "https://github.com/HiWords999/velopatch/releases/download/assets/Amir_9999_P.ucas"
     },
     {
       "name": "Amir_9999_P.utoc",
-      "size": 828335,
-      "sha256": "833a74ed7f100191e2d22760232e0c6cd8a59788cce5e639e55841c5e42bb8d3",
+      "size": 913127,
+      "sha256": "b150c49fac489f0dc30da28f2cf49c71056e9a2d8a9a2d94dd08c593d4c8953f",
       "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/Amir_9999_P.utoc"
+    },
+    {
+      "name": "pack_update.zip",
+      "size": 1059596,
+      "sha256": "5f80e19c04da06a3bf5d430f12cd3abe8c96005be34f4acec2518990827114d3",
+      "url": "https://raw.githubusercontent.com/HiWords999/velopatch/main/pack_update.zip"
     },
     {
       "name": "pc9272_mobile_and.pak",
